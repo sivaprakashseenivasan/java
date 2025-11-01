@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+@charset "UTF-8";
+/*logo*/
+
+.cric-sec{
+    background-color: white;
+}
+
+
+/**/
+.cric-sec .card img{
+    width: 100%;
+    height: 280px;
+    transform: scale(0.85);
+}
+.cric-sec .card{
+    margin: 30px 0px;
+    position: relative;
+    text-align: center;
+    background: linear-gradient(149deg, #192247 22.89%, #210e17 79.08%);
+    border-color: #183153;
+}
+.cric-sec .card-prize
+{
+    position: absolute;
+    top: 12%;
+    left: 16%;
+    color:#f76d37;
+    background-color: rgb(24, 238, 24);
+    padding: 0.6vw 0.6vw;
+    border-radius: 1vw;
+    font-weight: 700;
+    font-size: 1.6vw;
+    font-family: "Tektur", sans-serif;
+}
+.cric-sec .card-prize-amount{
+    color: white;
+    font-weight: 800;
+}
+/**/
+.cric-sec .cricket-field button{
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: 700;
+    border-color:red;
+    background-color:black;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: "Tektur", sans-serif;
+}
+/**/
+.cricket-field h4{
+    color:white;
+}
+.cricket-field h5{
+    font-weight: 700;
+    color: red;
+    font-family: "Tektur", sans-serif;
+}
+.game-discount{
+    font-weight: 700;
+}
+
+/*hover starts*/
+
+.cricket-field:hover{
+    background-color:red;
+    transition: 0.5s;
+}
+.cric-sec .card:hover{
+    background-color: black;
+}
+
+/*btn animie*/
+
+.cricket-field button{
+    animation-name: btn-animie;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes btn-animie{
+    0%{transform: scale(1);}
+    50%{transform: scale(1);}
+    100%{transform: scale(0.9);}
+} 
+.cricket-field button:hover{
+    background-color: black;
+    color:red;
+    border: 1px solid white; 
+}
+.cricket-field:hover img{
+    transform: scale(0.95);
+}
+.cricket-field:hover h4{
+    color: white;
+}
+ .game-discount{
+    color:white;
+}
+.cricket-field:hover .game-discount{
+    color: white;
+}

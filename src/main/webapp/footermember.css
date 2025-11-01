@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+.container-fluid.game-footer {
+    position: absolute;
+    bottom: 0;
+}
+
+.payment button{
+	padding:10px 15px;
+	color:white;
+	border:1px solid green;
+	background-color:green;
+	margin-top:20px;
+	font-weight:600;
+	font-family: "Tektur", sans-serif;	
+}
+.payment button:hover{
+	color:green;
+	border:2px solid green;
+	background-color:white;
+}

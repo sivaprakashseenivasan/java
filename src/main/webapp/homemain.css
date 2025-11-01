@@ -1,0 +1,284 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+}
+body{
+   background: url('./images/background.jpg');
+   background-size: contain;
+   
+}
+
+/**/
+/*logo*/
+.navbar-logo{
+    color: red;
+    padding-left: 5px;
+    font-size: 28px;
+}
+
+h4#user-change {
+    color: white;
+    background-color: blue;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.navbar{
+	margin-top:16px;
+}
+.naa a{
+    color: red;
+    font-family: "Tektur", sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+}
+.naa a:hover{
+    color: red;
+}
+.navy{
+    display: flex;
+}
+.nav-item a{
+    color: white;
+    font-size: 19px;
+    font-family: "Tektur", sans-serif;
+   
+}
+.nav-item a:hover{
+    color: red;
+    font-family: "Tektur", sans-serif;
+    border: 1px solid white;
+}
+
+.navbar-toggler-icon{
+    background-color:white;
+}
+.d-flex button{
+    background-color: white;
+    color: red;
+    padding: 8px 30px;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Tektur", sans-serif;
+}
+.d-flex button:hover{
+    background-color: transparent;
+    color: white;
+    font-family: "Tektur", sans-serif;
+    border:1px solid red;
+}   
+.nav-toggle button{
+    background-color: white;
+    color: white;
+}
+.hello{
+    background-color: black;
+}
+/**/
+
+
+.container.gaming {
+    margin-top: 70px;
+}
+
+.mainbar{
+    text-align: center;
+    padding: 180px 0px;
+    color: white;
+    
+}
+.mainbar h1{
+    font-size: 48px;
+    font-weight: 800;
+}
+.mainbar h2{
+    font-size: 35px;
+    font-weight: 700; 
+    color: white;
+    padding-top: 20px ;
+    font-family: "Tektur", sans-serif;
+     
+}
+/*view all games*/
+.gaming-all button{
+    background-color: white;
+    color: red;
+    border: 1px solid white;    
+    padding: 15px 25px;
+    font-weight: 700;
+    font-size: 18px;
+    font-family: "Tektur", sans-serif;
+}
+.gaming-all button:hover{
+    color: black;
+    border: 2px solid white;
+}
+.game-head{
+    color: white;
+    padding: 30px 0px 0px 0px;
+    text-align: left;
+}
+
+/*carousel starts*/
+.carousel-item img{
+    width: 85%;
+    height: 250px;
+    margin: 0% 5%;
+    border-radius: 10px;
+    position: relative;
+    opacity: 0.9;
+}
+.carousel-item a:hover img{
+    transform: scale(1.1);
+    transition: 0.5;
+}
+.carousel-item a{
+    text-decoration: none;
+}
+
+.carousel-item .card{
+    background-color: black;
+}
+.carousel-item h5{
+    color: white;
+    font-family: "Tektur", sans-serif;
+}
+.card-body button{
+	background-color: black;
+	color:red;
+    border: 1px solid white;
+    padding: 8px 18px;
+    font-weight: 700;
+    border-radius: 5px;
+}
+.card-body button:hover{
+    background-color: white;
+    color: red;
+    border: none;
+    transform: 0.1s;
+}
+
+.carousel-indicators button{
+    background-color: red;
+}
+
+
+.carousel-inner .carousel-item.active,
+.carousel-inner .carousel-item-next,
+.carousel-inner .carousel-item-prev{
+    display: flex;
+    
+}
+
+.carousel-inner .carousel-item-end,
+.carousel-inner .carousel-item-start{
+    transform: translateX(0);
+}
+/*description*/
+.description h3{
+    text-align: left;
+    color: white;
+}
+.description{
+    margin-top: 50px;
+}
+.desc-detail{
+    background: linear-gradient(149deg, #192247 0%, #210e17 99.08%);
+    color: white;
+    padding: 30px;
+    border-radius:20px;
+    transform: scale(0.9);    
+}
+.desc-detail h3{
+    font-family: "Tektur", sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+.desc-detail p{
+    font-size: 19px;
+    padding: 10px 20px;
+    color: rgb(117, 114, 114);
+    font-weight: 500;
+    text-align: left;
+}
+.desc-detail:hover{
+    transform: scale(1);
+}
+/* abou starts*/
+.about-cup video{
+    width: 500px;
+    height: auto;
+   
+
+}
+.about-text p{
+    padding: 12px 0px;
+    color: white;
+    text-align: left;
+    font-size: 18px;
+}
+.about-text h2{
+    text-align: left;
+    font-family: "Tektur", sans-serif;
+    color: white;
+}
+.container.about-arena.text-center {
+    margin-top: 70px;
+    background-color: black;
+}
+.gaming-all{
+    background-color: black;
+}
+/*client side*/
+.sponserships h2{
+     color: white;
+     text-align: left;
+    font-family: "Tektur", sans-serif;
+
+}
+.client-side img{
+    width: 300px;
+    height: 300px;
+    margin-top: 13px;
+}
+.client-side img:hover{
+    transform: scale(1.2);
+}
+
+.container.sponserships.text-center {
+    margin-top: 70px;
+}
+
+/*footer*/
+.footer{
+   background: linear-gradient(149deg, #192247 0%, #210e17 99.08%);
+    padding-bottom:50px ;
+    margin-top: 50px;
+}
+.footer h3{
+    color: red;
+    font-size: 23px;
+    padding-top:40px;
+    padding-left: 100px;
+}
+.footer h5{
+    color: white;
+    font-size: 15px;
+    padding-top: 12px;
+    padding-left: 100px;
+}
+.footer a{
+    text-decoration: none;
+}
+
+.footer address{
+    color: white;
+    padding-top: 12px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+
+

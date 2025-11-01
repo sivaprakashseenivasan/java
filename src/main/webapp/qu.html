@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .question-main{
+            width: 400px;
+            margin-left: 30%;
+            margin-top: 4%;
+        }
+        #p1,#p2,#p3,#p4,#p5{
+            display: none;
+            color:black;
+            font-weight: 600;
+        }
+        #q1,#q2,#q3,#q4,#q5{
+            background-color: rgb(203, 202, 202);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 10px;
+            
+        }
+        #h1,#h2,#h3,#h4,#h5{
+            color: orangered;
+        }
+        button{
+            background-color: orangered;
+            padding: 10px 15px;
+            border: 1px solid orangered;
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            margin-top: 10px;
+            cursor: progress;
+        }
+    </style>
+</head>
+<body>
+    <div class="question-main">
+        <h2 class="head" style="text-align: center">FAQ about Robotics</h2>
+            <div id="q1">
+                <h3 id ="h1">1.what is robotics</h3>
+                <p id="p1">Robotics is the interdisciplinary field focused on designing, constructing, operating, and applying robots, including the computer systems that control them, their sensory feedback, and information processing</p>
+            </div>
+                        <div id="q2">
+                <h3 id ="h2">2.why we use robotics</h3>
+                <p id="p2">Robots excel at performing the same motion or procedure over and over—like welding, painting, or pick-and-place—without fatigue or loss of quality</p>
+            </div>
+                        <div id="q3">
+                <h3 id ="h3">3.Is robotics is future</h3>
+                <p id="p3">As advances in AI, sensors, materials, and connectivity accelerate, robots will play increasingly central roles across nearly every domain</p>
+            </div>
+                       <div id="q4">
+                <h3 id ="h4">4.Advantages in robotics</h3>
+                <p id="p4">Increased Productivity & Throughput,Superior Precision & Consistency,Flexibility & Scalability etc</p>
+            </div>
+                        <div id="q5">
+                <h3 id ="h5">5.Disadvantages in robotics</h3>
+                <p id="p5">Limited Flexibility in Unstructured Environments, Job Displacement & Workforce Impact, Ensuring secure communication and robust access controls adds another layer of complexity.</p>
+            </div>
+            <a href="anform.html"><button>Register</button></a>
+    </div>
+
+    <script>
+        var a1=document.getElementById("q1");
+        var b1=document.getElementById("p1");
+
+        var a2=document.getElementById("q2");
+        var b2=document.getElementById("p2");
+
+        var a3=document.getElementById("q3");
+        var b3=document.getElementById("p3");
+
+        var a4=document.getElementById("q4");
+        var b4=document.getElementById("p4");
+
+        var a5=document.getElementById("q5");
+        var b5=document.getElementById("p5");
+        
+        a1.addEventListener("click",()=>{
+            b1.style.display="block";
+            b2.style.display="none";
+            b3.style.display="none";
+            b4.style.display="none";
+            b5.style.display="none";
+        })
+        a2.addEventListener("click",()=>{
+            b2.style.display="block";
+            b1.style.display="none";
+            b3.style.display="none";
+            b4.style.display="none";
+            b5.style.display="none";
+        })
+        a3.addEventListener("click",()=>{
+            b3.style.display="block";
+            b2.style.display="none";
+            b1.style.display="none";
+            b4.style.display="none";
+            b5.style.display="none";
+        })
+        a4.addEventListener("click",()=>{
+            b4.style.display="block";
+            b2.style.display="none";
+            b3.style.display="none";
+            b1.style.display="none";
+            b5.style.display="none";
+        })
+        a5.addEventListener("click",()=>{
+            b5.style.display="block";
+            b2.style.display="none";
+            b3.style.display="none";
+            b4.style.display="none";
+            b1.style.display="none";
+        })
+    </script>
+</body>
+</html>
